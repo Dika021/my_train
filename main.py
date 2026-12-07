@@ -1,4 +1,3 @@
-from pydoc import text
 import sys
 import time
 
